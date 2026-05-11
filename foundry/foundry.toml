@@ -14,5 +14,4 @@ fs_permissions = [
 optimizer = true
 optimizer_runs = 500
 
-
 # See more config options https://github.com/foundry-rs/foundry/blob/master/crates/config/README.md#all-options

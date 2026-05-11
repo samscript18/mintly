@@ -20,7 +20,7 @@ export default function RecentlyListedNFTs() {
                             with a few clicks.
                         </p>
                     </div>
-                    <div className="flex items-center gap-3">
+                    <div className="flex  items-center gap-3">
                         <Link
                             href="/list-nft"
                             className="btn-primary inline-flex items-center justify-center rounded-full px-5 py-3 text-sm font-semibold"
